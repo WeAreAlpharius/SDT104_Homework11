@@ -78,7 +78,7 @@ RenderCard(a);
 
 const totalCharacters = a.reduce((sum, i) => {
     return sum + i.title.length;
-});
+}, 0);
 console.log('Total characters in titles:', totalCharacters);
 
 const sorted = a.sort((a, b) => {
